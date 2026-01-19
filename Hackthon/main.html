@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart-Parking</title>
+
+  <!-- Leaflet CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+
+  <!-- Our CSS -->
+  <link rel="stylesheet" href="main.css">
+  <link rel="icon" type="image" href="/Hackthon/logo.png">
+</head>
+<body>
+
+  <!-- Panel for input boxes -->
+  <div class="panel">
+    <input id="source" placeholder="Enter source">
+    <input id="destination" placeholder="Enter destination"><br>
+    <button onclick="findRoute()">Find Route</button>
+    <h6>Note:*please wait it will take few seconds while find the best route*</h6>
+  </div>
+
+  <!-- Map container -->
+  <div id="map"></div>
+
+  <!-- Leaflet JS -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <!-- Our JS -->
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

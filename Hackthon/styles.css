@@ -1,0 +1,278 @@
+/* ================= RESET ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* ================= HEADER / NAVBAR ================= */
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 100;
+    padding: 10px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: rgba(0, 0, 0, 0.5);
+}
+
+header img {
+    border-radius: 50%;
+}
+
+nav a {
+    color: #fff;
+    margin-left: 25px;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #00ffcc;
+}
+
+/* ================= HERO IMAGE ================= */
+.hero-img {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+    z-index: -1;
+}
+
+/* ================= HERO TEXT ================= */
+/* HERO SECTION */
+.hero-section {
+    position: relative;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.hero-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(60%);
+}
+
+/* TEXT CENTER */
+.hero-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+}
+.login-btn {
+    display: inline-block;
+    padding: 14px 36px;
+    font-size: 18px;
+    font-weight: bold;
+    color: rgb(255, 255, 255);
+    background: hsla(0, 0%, 0%, 0.501);
+    border-radius: 50px;
+    text-decoration: none;
+    animation: slideFade 1.2s ease-out forwards;
+    border-color: hsl(0, 0%, 100%);
+    padding-top: 10px;
+}
+
+/* Single animation */
+@keyframes slideFade {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.hero-text h1,
+.hero-text p {
+    animation: textFadeUp 1.2s ease-out forwards;
+}
+
+/* Slight delay for paragraph */
+.hero-text p {
+    animation-delay: 0.3s;
+}
+
+/* ONE animation */
+@keyframes textFadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+
+
+/* ================= SECTIONS ================= */
+section {
+    min-height: 100vh;
+    padding: 120px 60px;
+    color: #fff;
+}
+
+#about, #features, #contact {
+    background: rgba(0, 0, 0, 0.7);
+}
+
+section h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+/* ================= FEATURES ================= */
+#features ul {
+    list-style: none;
+    font-size: 18px;
+}
+
+#features li {
+    margin: 12px 0;
+}
+
+/* ================= CONTACT FORM ================= */
+form {
+    max-width: 400px;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 6px;
+    border: none;
+}
+
+form button {
+    padding: 10px;
+    width: 100%;
+    background: #00ffcc;
+    border: none;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+form button:hover {
+    background: #00cca3;
+}
+
+/* ================= ANIMATION ================= */
+@keyframes slideFade {
+    0% {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+footer{
+    background-color: #fff;
+}
+#features div.even {
+    width: 500px;
+    border: 2px solid hsl(0, 0%, 100%);
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    float: left;     /* EVEN → LEFT ✅ */
+    margin: 20px;
+    background-color: hsl(0, 0%, 0%);
+    color: white;
+}
+
+#features div.odd {
+    width: 500px;
+    border: 2px solid hsl(0, 0%, 100%);
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    float: right;    /* ODD → RIGHT ✅ */
+    margin: 20px;
+    background-color: hsl(0, 0%, 0%);
+    color: white;
+}
+
+#features h2 {
+  color: rgb(22, 179, 11);
+}
+#contacts iframe{
+    float: left;
+    display: flow-root;
+}
+/* Container to align side by side */
+.contact-container {
+    display: flex;
+    gap: 30px;
+    padding: 40px;
+}
+
+/* Left form */
+.contact-form {
+    flex: 1;
+}
+
+/* Right iframe */
+.contact-iframe {
+    flex: 1;
+}
+
+/* iframe styling */
+.contact-iframe iframe {
+    width: 100%;
+    height: 500px;
+    border-radius: 10px;
+}
+
+/* form inputs */
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border: none;
+}
+
+.contact-form button {
+    width: 100%;
+    padding: 12px;
+    background: #00ffc8;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+
+
+
+
+
+
+
+
+
